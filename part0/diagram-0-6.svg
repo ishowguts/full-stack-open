@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Arial, sans-serif">
+  <rect width="800" height="400" fill="#f8fafc"/>
+  <text x="400" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e293b">Exercise 0.6 — Other possibilities (server renders everything)</text>
+  <!-- Browser -->
+  <rect x="60" y="120" width="300" height="180" rx="12" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="210" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#3730a5">Browser</text>
+  <text x="210" y="185" text-anchor="middle" font-size="13" fill="#475569">just displays HTML</text>
+  <text x="210" y="210" text-anchor="middle" font-size="13" fill="#475569">sent by the server</text>
+  <text x="210" y="235" text-anchor="middle" font-size="13" fill="#475569">(no client-side rendering)</text>
+  <!-- Server -->
+  <rect x="440" y="120" width="300" height="180" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="590" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#15803d">Server</text>
+  <text x="590" y="185" text-anchor="middle" font-size="13" fill="#475569">renders the full HTML</text>
+  <text x="590" y="210" text-anchor="middle" font-size="13" fill="#475569">page on every request</text>
+  <text x="590" y="235" text-anchor="middle" font-size="13" fill="#475569">(SSR / server-rendered)</text>
+  <!-- Arrow -->
+  <line x1="360" y1="210" x2="440" y2="210" stroke="#6366f1" stroke-width="3" marker-end="url(#arrow4)"/>
+  <defs><marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#6366f1"/></marker></defs>
+  <text x="400" y="195" text-anchor="middle" font-size="12" fill="#6366f1">HTTP GET</text>
+  <text x="400" y="250" text-anchor="middle" font-size="12" fill="#64748b">server returns rendered HTML</text>
+</svg>
